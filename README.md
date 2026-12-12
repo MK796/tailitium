@@ -269,12 +269,12 @@ image: ghcr.io/MK796/tailitium:latest
 
 Use a specific release tag:
 ```yaml
-image: ghcr.io/MK796/tailitium:v1.0.28
+image: ghcr.io/MK796/tailitium:v1.0.29
 ```
 
 Use an upstream-combination tag:
 ```yaml
-image: ghcr.io/MK796/tailitium:t15.6.2-ts1.106.4
+image: ghcr.io/MK796/tailitium:t15.6.2-ts1.106.5
 ```
 
 ## Important notes
