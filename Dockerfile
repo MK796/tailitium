@@ -1,4 +1,4 @@
-FROM tailscale/tailscale:v1.106.5 AS tailscale
+FROM tailscale/tailscale:v1.106.6 AS tailscale
 FROM technitium/dns-server:15.6.2
 
 USER root
